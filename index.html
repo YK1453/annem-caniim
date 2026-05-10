@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canım Annem - Özel Kutlama</title>
+    <!-- Animasyon Kütüphanesi (AOS) -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #064e3b; /* En koyu yeşil */
+            color: #f0fdf4;
+            overflow-x: hidden;
+        }
+        .serif { font-family: 'Playfair Display', serif; }
+        
+        /* Geçişli Arka Planlar */
+        .section-1 { background: linear-gradient(180deg, #166534 0%, #14532d 100%); }
+        .section-2 { background: linear-gradient(180deg, #14532d 0%, #064e3b 100%); }
+        .section-3 { background: linear-gradient(180deg, #064e3b 0%, #052e16 100%); }
+
+        .parallax-text {
+            text-shadow: 0 10px 20px rgba(0,0,0,0.3);
+        }
+        
+        .floating-flower {
+            position: absolute;
+            font-size: 3rem;
+            filter: blur(1px);
+            opacity: 0.5;
+            z-index: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- BÖLÜM 1: GİRİŞ (HERO) -->
+    <section class="section-1 min-h-screen flex flex-col items-center justify-center relative px-4">
+        <div class="floating-flower top-10 left-10 animate-bounce">🌸</div>
+        <div class="floating-flower bottom-20 right-20 animate-pulse" style="animation-delay: 2s;">🌿</div>
+        
+        <h1 data-aos="zoom-out" data-aos-duration="2000" class="serif text-6xl md:text-9xl text-center font-bold parallax-text">
+            Sultanım...
+        </h1>
+        <p data-aos="fade-up" data-aos-delay="800" class="mt-6 text-xl text-green-200 tracking-widest uppercase">
+            Aşağıya Kaydırın
+        </p>
+        <div class="absolute bottom-10 animate-bounce text-3xl">↓</div>
+    </section>
+
+    <!-- BÖLÜM 2: ANLAMLI SÖZ -->
+    <section class="section-2 min-h-screen flex items-center justify-center px-6 relative">
+        <div class="max-w-4xl text-center">
+            <h2 data-aos="fade-right" class="serif text-4xl md:text-6xl mb-8 leading-tight">
+                "Cennet anaların ayakları altındadır."
+            </h2>
+            <div data-aos="stretch-x" class="h-1 w-full bg-green-400 mb-8"></div>
+            <p data-aos="fade-left" class="text-lg md:text-2xl font-light italic text-green-100 leading-relaxed">
+                Her adımında sevgi, her bakışında huzur var. Senin varlığın bu dünyadaki en güzel bahar kokusu. 
+                Hayatımın en değerli rehberi, iyi ki varsın.
+            </p>
+        </div>
+        <div class="absolute right-0 top-1/4 text-8xl opacity-10">🍃</div>
+    </section>
+
+    <!-- BÖLÜM 3: ÖZELLİKLER (SATIŞ SİTESİ GİBİ) -->
+    <section class="section-3 min-h-screen py-20 px-4">
+        <div class="container mx-auto">
+            <h3 data-aos="fade-down" class="serif text-center text-4xl md:text-5xl mb-20">Neden Dünyanın En İyi Annesi?</h3>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <!-- Kart 1 -->
+                <div data-aos="flip-left" class="bg-white/5 p-8 rounded-3xl border border-white/10 backdrop-blur-md">
+                    <div class="text-5xl mb-6">💖</div>
+                    <h4 class="text-2xl font-bold mb-4">Sonsuz Sevgi</h4>
+                    <p class="text-green-200">Karşılıksız ve her daim taze kalan tek güç. Senin sevgin dünyayı güzelleştiriyor.</p>
+                </div>
+
+                <!-- Kart 2 -->
+                <div data-aos="flip-left" data-aos-delay="300" class="bg-white/5 p-8 rounded-3xl border border-white/10 backdrop-blur-md">
+                    <div class="text-5xl mb-6">🛡️</div>
+                    <h4 class="text-2xl font-bold mb-4">Güvenli Liman</h4>
+                    <p class="text-green-200">Fırtınalar koptuğunda sığınabildiğim en sıcak yuva her zaman senin kucağın.</p>
+                </div>
+
+                <!-- Kart 3 -->
+                <div data-aos="flip-left" data-aos-delay="600" class="bg-white/5 p-8 rounded-3xl border border-white/10 backdrop-blur-md">
+                    <div class="text-5xl mb-6">🌟</div>
+                    <h4 class="text-2xl font-bold mb-4">Eşsiz Sabır</h4>
+                    <p class="text-green-200">Geceler boyu uykusuz kalsan da yüzündeki o gülümsemeyi hiç eksik etmedin.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BÖLÜM 4: FİNAL (KUTLAMA) -->
+    <section class="section-1 min-h-screen flex flex-col items-center justify-center text-center px-4">
+        <div class="mb-10 text-9xl" data-aos="zoom-in-up">💐</div>
+        <h2 data-aos="zoom-in" class="serif text-5xl md:text-8xl mb-6">
+            Anneler Günün <br> Kutlu Olsun!
+        </h2>
+        <p data-aos="fade-up" class="text-xl text-green-200 mb-12">Her günün bir bayram havasında geçsin.</p>
+        
+        <button data-aos="fade-up" data-aos-delay="500" class="px-12 py-5 bg-green-200 text-green-950 rounded-full font-bold text-xl hover:bg-white hover:scale-110 transition-all shadow-2xl">
+            Sana Minnettarım ✨
+        </button>
+    </section>
+
+    <!-- Animasyon Scriptleri -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Animasyonları başlat
+        AOS.init({
+            duration: 1200, // Animasyon süresi
+            once: false,    // Yukarı çıkarken de tekrar etsin
+            mirror: true    // Scroll sırasında iki yönlü çalışsın
+        });
+    </script>
+</body>
+</html>
